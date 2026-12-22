@@ -17,6 +17,11 @@ clip-path:polygon(0 24px,12px 24px,12px 12px,24px 12px,24px 0,calc(100% - 24px) 
 .card strong{font-size:clamp(1.7rem,7vw,2.4rem);line-height:1.1}
 .card:hover{filter:brightness(1.15)}
 .card:focus-visible{outline:none;box-shadow:inset 0 0 0 16px #93C5FD}
+.card{justify-content:flex-end;padding:0;gap:0;background:var(--img) top center/cover,var(--c)}
+.card strong,.card span{width:100%;background:var(--c);padding:0 1rem}
+.card strong{padding-top:.6rem}.card span{padding-bottom:.9rem}
+.card:not(.p0){border-top:14px solid var(--c)}
+.card:focus-visible{box-shadow:inset 0 0 0 8px #93C5FD}
 .p0{left:24%;top:14%;z-index:4}.p1{left:14%;top:0;z-index:3}.p2{left:0;top:14%;z-index:2}.p3{left:8%;top:23%;z-index:1}
 .card:not(.p0)>*{visibility:hidden}
 button{font:inherit;color:#fff;background:#3B5BFF;border:0;padding:.7rem 1.6rem;cursor:pointer}
@@ -29,10 +34,10 @@ button:hover{background:#1E3A8A}button:focus-visible{outline:3px solid #C56AFF;o
 <h1>Websites for local trades</h1>
 <p class="tag">See more. Achieve more.</p>
 <nav class="deck" aria-label="Websites">
-<a class="card p0" href="roofpro/" style="--c:#3B5BFF"><strong>RoofPro</strong><span>Open site</span></a>
-<a class="card p1" href="auto-detailing/" style="--c:#8B20F5"><strong>Auto Detailing</strong><span>Open site</span></a>
-<a class="card p2" href="landscaping/" style="--c:#C56AFF;--t:#0B0B0F"><strong>Greenhaven</strong><span>Open site</span></a>
-<a class="card p3" href="roofing/" style="--c:#93C5FD;--t:#0B0B0F"><strong>Crownline Roofing</strong><span>Open site</span></a>
+<a class="card p0" href="roofpro/" style="--img:url(thumbs/roofpro.jpg);--c:#3B5BFF"><strong>RoofPro</strong><span>Open site</span></a>
+<a class="card p1" href="auto-detailing/" style="--img:url(thumbs/auto-detailing.jpg);--c:#8B20F5"><strong>Auto Detailing</strong><span>Open site</span></a>
+<a class="card p2" href="landscaping/" style="--img:url(thumbs/landscaping.jpg);--c:#C56AFF;--t:#0B0B0F"><strong>Greenhaven</strong><span>Open site</span></a>
+<a class="card p3" href="roofing/" style="--img:url(thumbs/roofing.jpg);--c:#93C5FD;--t:#0B0B0F"><strong>Crownline Roofing</strong><span>Open site</span></a>
 </nav>
 <button type="button">Next site</button>
 <script>
